@@ -3,7 +3,7 @@
     "Author": "Ice, QiongHHHZZZ, blackappleD",
     "Name": "Ice's Cosmic Exploration (ICE)",
     "InternalName": "ICE-bld",
-    "AssemblyVersion": "1.0.0.4003",
+    "AssemblyVersion": "1.0.0.7001",
     "IsTestingExclusive": false,
     "Description": "国服维护版宇宙探索插件，支持采集、制作、钓鱼与任务自动化。新增雇员自动续约功能。",
     "ApplicableVersion": "any",
@@ -16,8 +16,8 @@
     "IconUrl": "https://raw.githubusercontent.com/blackappleD/DalamudPlugins/main/icons/ice.png",
     "Punchline": "欢迎来到月球。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/Ices-Cosmic-Exploration/releases/download/v1.0.0.4003/ICE.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/Ices-Cosmic-Exploration/releases/download/v1.0.0.4003/ICE.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/Ices-Cosmic-Exploration/releases/download/v1.0.0.7001/ICE.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/Ices-Cosmic-Exploration/releases/download/v1.0.0.7001/ICE.zip"
   },
   {
     "Author": "Critical_Impact, blackappleD",
@@ -66,7 +66,7 @@
     "Author": "The Combat Reborn Team, blackappleD",
     "Name": "GatherBuddy Reborn（国服维护版）",
     "InternalName": "GatherBuddyReborn-bld",
-    "AssemblyVersion": "7.5.0.5019",
+    "AssemblyVersion": "7.5.0.5020",
     "IsTestingExclusive": false,
     "Description": "添加多种命令, 可按物品名称查找采集点、鱼类及其位置, 并提供界面追踪特殊刷新时间与天气条件, 还可基于指定清单和条件自动采集物品, 自动采集需要 vnavmesh",
     "ApplicableVersion": "any",
@@ -86,8 +86,8 @@
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png",
     "Punchline": "极致简化采集与钓鱼",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/GatherBuddyReborn/releases/download/7.5.0.5019/GatherbuddyReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/GatherBuddyReborn/releases/download/7.5.0.5019/GatherbuddyReborn.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/GatherBuddyReborn/releases/download/7.5.0.5020/GatherbuddyReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/GatherBuddyReborn/releases/download/7.5.0.5020/GatherbuddyReborn.zip"
   },
   {
     "Author": "Taurenkey, Kagekazu, Knightmore, kawaii, wah, blackappleD",
@@ -140,7 +140,7 @@
     "Author": "Faye, Kage, blackappleD",
     "Name": "BOCCHI（维护版）",
     "InternalName": "BOCCHI-bld",
-    "AssemblyVersion": "4.3.0.1",
+    "AssemblyVersion": "4.5.0.1",
     "Description": "新月岛（Occult Crescent）辅助插件 BOCCHI 的维护版：自动寻路宝箱/FATE/CE、奖励面板、自动化模式等。\n本版本新增：修复“魔法罐与寻宝”模式下白银币触发自动购物后角色不动、直到结束寻宝才去购物的问题（购物和暂停期间不再每帧停止寻路）。\n与原版 BOCCHI 不能同时启用；命令仍为 /bocchi。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/blackappleD/BOCCHI",
@@ -155,8 +155,8 @@
     "IconUrl": "https://raw.githubusercontent.com/blackappleD/BOCCHI/master/assets/icon.png",
     "Punchline": "新月岛辅助插件 BOCCHI 维护版，支持辅助职业技能黑名单",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/BOCCHI/releases/download/v4.3.0.1/BOCCHI-bld.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/BOCCHI/releases/download/v4.3.0.1/BOCCHI-bld.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/BOCCHI/releases/download/v4.5.0.1/BOCCHI-bld.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/BOCCHI/releases/download/v4.5.0.1/BOCCHI-bld.zip"
   },
   {
     "Author": "blackappleD",
@@ -353,7 +353,7 @@
     "Author": "liza, qstxiv, & various contributors & QianChangUwU(国服特化), blackappleD",
     "Name": "Questionable（国服维护版）",
     "InternalName": "Questionable",
-    "AssemblyVersion": "15.756.3.5804",
+    "AssemblyVersion": "15.756.3.6401",
     "IsTestingExclusive": false,
     "Description": "一个小小的任务助手插件，能在可能的情况下自动为你完成任务。使用导航网格自动行走到所有任务路径点，并尝试沿途自动完成所有步骤（不包括副本、单人职责和战斗）。\n\n并非所有任务都受支持，请查看GitHub仓库获取最新列表。\n\n所需插件：vnavmesh、TextAdvance、Lifestream\n\n基于 QianChangUwU 的国服特化版（https://github.com/QianChangUwU/Questionable）构建，原插件为 PunishXIV/Questionable。",
     "ApplicableVersion": "any",
@@ -370,8 +370,8 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/94",
     "Punchline": "一个小小的任务助手插件。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.5804/Questionable.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.5804/Questionable.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6401/Questionable.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6401/Questionable.zip"
   },
   {
     "Author": "NightmareXIV, blackappleD",
