@@ -43,7 +43,7 @@
     "Author": "Herculezz, erdelf, blackappleD",
     "Name": "AutoDuty（国服维护版）",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "0.0.0.40901",
+    "AssemblyVersion": "0.0.0.40902",
     "IsTestingExclusive": false,
     "Description": "自动跑本插件，支持亲信战友、副本协助、冒险者分队、异闻副本与常规副本，需要 BossMod、vnavmesh 及循环插件（Wrath Combo、BossMod 自动循环或 RSR）。",
     "ApplicableVersion": "any",
@@ -59,8 +59,8 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/54",
     "Punchline": "自动跑本，解放双手。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/AutoDuty/releases/download/0.0.0.40901/AutoDuty-bld.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/AutoDuty/releases/download/0.0.0.40901/AutoDuty-bld.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/AutoDuty/releases/download/0.0.0.40902/AutoDuty-bld.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/AutoDuty/releases/download/0.0.0.40902/AutoDuty-bld.zip"
   },
   {
     "Author": "The Combat Reborn Team, blackappleD",
@@ -353,7 +353,7 @@
     "Author": "liza, qstxiv, & various contributors & QianChangUwU(国服特化), blackappleD",
     "Name": "Questionable（国服维护版）",
     "InternalName": "Questionable",
-    "AssemblyVersion": "15.756.3.6402",
+    "AssemblyVersion": "15.756.3.6403",
     "IsTestingExclusive": false,
     "Description": "一个小小的任务助手插件，能在可能的情况下自动为你完成任务。使用导航网格自动行走到所有任务路径点，并尝试沿途自动完成所有步骤（不包括副本、单人职责和战斗）。\n\n并非所有任务都受支持，请查看GitHub仓库获取最新列表。\n\n所需插件：vnavmesh、TextAdvance、Lifestream\n\n基于 QianChangUwU 的国服特化版（https://github.com/QianChangUwU/Questionable）构建，原插件为 PunishXIV/Questionable。",
     "ApplicableVersion": "any",
@@ -370,8 +370,8 @@
     "IconUrl": "https://puni.sh/api/plugins/icon/94",
     "Punchline": "一个小小的任务助手插件。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6402/Questionable.zip",
-    "DownloadLinkUpdate": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6402/Questionable.zip"
+    "DownloadLinkInstall": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6403/Questionable.zip",
+    "DownloadLinkUpdate": "https://github.com/blackappleD/Questionable/releases/download/v15.756.3.6403/Questionable.zip"
   },
   {
     "Author": "NightmareXIV, blackappleD",
